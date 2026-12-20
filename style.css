@@ -1,0 +1,92 @@
+body {
+    font-family: sans-serif;
+    background-color: rgba(132, 0, 255, 0.48);
+    border: 6px solid purple;
+}
+
+.link-header{
+    background-color: blueviolet;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 20px;
+    color: plum;
+    font-size: 40px;
+    border: 6px solid purple;
+}
+
+
+.link-header:hover{
+    background-color: black;
+}
+
+
+h1{
+    color: rgb(81, 9, 148);
+    font-size: 76px;
+    text-align: center;
+    border: 6px solid purple;
+}
+
+
+ul{
+    color: rgb(1, 1, 9);
+    font-size: 20px;
+}
+
+footer{
+    padding: 65px 0px 80px 80px;
+    display: contents;
+    justify-content: center;
+}
+
+p {
+    font-size: 24px;
+    margin-left: 60px;
+}
+
+
+.text-big {
+    font-size: 48px;
+    margin-left: 60px;
+}
+
+.link-text {
+    color: rgb(240, 43, 17);
+    text-decoration: none;
+    border-bottom: 2px solid brown;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+
+nav a {
+    text-decoration: none;
+    font-size: 30px;
+    color: purple ;
+    margin: 30px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: blueviolet;
+    }
+
+
+nav a:hover{
+    background-image: linear-gradient(plum, blueviolet);
+    box-shadow: 0 10px 5px 0 navy, 0 20px 5px 0 black;
+    transition: all 0.5s linear;
+}
+
+
+ol {
+    font-size: 30px;
+    margin-left: 68px;
+}
+
+h2 {
+    color: blueviolet;
+    font-size: 70px;
+    margin-left: 60px;
+}
